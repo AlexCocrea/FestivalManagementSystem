@@ -1,0 +1,739 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\FestivalApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\data\\festtivalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\data\\festtivalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\implementations\\festivalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\implementations\\festivalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\implementations\\rezervarerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\implementations\\rezervarerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\festivalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\festivalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\mainformadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\mainformartist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformartist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\evenimentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\evenimentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\ievenimentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\ievenimentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\implementations\\evenimentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\implementations\\evenimentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\mainformuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\mainformuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\imainformwithuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\imainformwithuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\models\\bilet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\models\\bilet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\models\\eveniment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\models\\eveniment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\models\\festival.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\models\\festival.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\models\\rezervare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\models\\rezervare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\mainformartist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformartist.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|C:\\Users\\User\\source\\repos\\FestivalApp\\festivalapp\\mainformartist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformartist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\mainformadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|C:\\Users\\User\\source\\repos\\FestivalApp\\festivalapp\\mainformadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\ifestivalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\ifestivalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\irezervareservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\irezervareservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|C:\\Users\\User\\source\\repos\\FestivalApp\\festivalapp\\mainformuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainformuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\festivalapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\festivalapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|C:\\Users\\User\\source\\repos\\FestivalApp\\festivalapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|C:\\Users\\User\\source\\repos\\FestivalApp\\festivalapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\rezervareservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\rezervareservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\biletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\biletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\services\\ibiletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\services\\ibiletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\interfaces\\irezervarerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\interfaces\\irezervarerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\interfaces\\ifestivalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\interfaces\\ifestivalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\interfaces\\ievenimentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\interfaces\\ievenimentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\interfaces\\ibiletrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\interfaces\\ibiletrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|c:\\users\\user\\source\\repos\\festivalapp\\festivalapp\\repositories\\implementations\\biletrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\repositories\\implementations\\biletrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|C:\\Users\\User\\source\\repos\\FestivalApp\\festivalapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09600B88-E2A9-40E2-9036-73CBB47E795F}|FestivalApp\\FestivalApp.csproj|solutionrelative:festivalapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FesttivalContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Data\\FesttivalContext.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Data\\FesttivalContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Data\\FesttivalContext.cs",
+              "RelativeToolTip": "FestivalApp\\Data\\FesttivalContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:03:32.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FestivalService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\FestivalService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\FestivalService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\FestivalService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\FestivalService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:20:05.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FestivalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\FestivalRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Implementations\\FestivalRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\FestivalRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Implementations\\FestivalRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:09:33.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EvenimentService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\EvenimentService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\EvenimentService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\EvenimentService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\EvenimentService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:20:31.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEvenimentService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IEvenimentService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\IEvenimentService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IEvenimentService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\IEvenimentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:20:20.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EvenimentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\EvenimentRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Implementations\\EvenimentRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\EvenimentRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Implementations\\EvenimentRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:09:46.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Implementations\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Implementations\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:06:16.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RezervareRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\RezervareRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Implementations\\RezervareRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\RezervareRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Implementations\\RezervareRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:10:25.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainFormArtist.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormArtist.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormArtist.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormArtist.cs",
+              "RelativeToolTip": "FestivalApp\\MainFormArtist.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCYAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:08:45.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainFormUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormUser.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormUser.cs",
+              "RelativeToolTip": "FestivalApp\\MainFormUser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:03:49.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\LoginForm.cs",
+              "RelativeToolTip": "FestivalApp\\LoginForm.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:29:08.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainFormAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormAdmin.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormAdmin.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormAdmin.cs",
+              "RelativeToolTip": "FestivalApp\\MainFormAdmin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:07:33.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainFormUser.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormUser.Designer.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormUser.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormUser.Designer.cs",
+              "RelativeToolTip": "FestivalApp\\MainFormUser.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:03:46.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IMainFormWithUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\IMainFormWithUser.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\IMainFormWithUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\IMainFormWithUser.cs",
+              "RelativeToolTip": "FestivalApp\\IMainFormWithUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:02:33.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Program.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Program.cs",
+              "RelativeToolTip": "FestivalApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:27:32.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\User.cs",
+              "RelativeToolTip": "FestivalApp\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:01:35.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Rezervare.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\Rezervare.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Models\\Rezervare.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\Rezervare.cs",
+              "RelativeToolTip": "FestivalApp\\Models\\Rezervare.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:02:52.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Bilet.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\Bilet.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Models\\Bilet.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\Bilet.cs",
+              "RelativeToolTip": "FestivalApp\\Models\\Bilet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:02:35.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Eveniment.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\Eveniment.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Models\\Eveniment.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\Eveniment.cs",
+              "RelativeToolTip": "FestivalApp\\Models\\Eveniment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:02:24.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Festival.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\Festival.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Models\\Festival.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Models\\Festival.cs",
+              "RelativeToolTip": "FestivalApp\\Models\\Festival.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:01:54.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainFormArtist.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormArtist.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormArtist.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormArtist.cs [Design]",
+              "RelativeToolTip": "FestivalApp\\MainFormArtist.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:08:39.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MainFormAdmin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormAdmin.Designer.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormAdmin.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormAdmin.Designer.cs",
+              "RelativeToolTip": "FestivalApp\\MainFormAdmin.Designer.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:07:37.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainFormArtist.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormArtist.Designer.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormArtist.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormArtist.Designer.cs",
+              "RelativeToolTip": "FestivalApp\\MainFormArtist.Designer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:08:43.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainFormAdmin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormAdmin.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormAdmin.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormAdmin.cs [Design]",
+              "RelativeToolTip": "FestivalApp\\MainFormAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:07:26.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IFestivalService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IFestivalService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\IFestivalService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IFestivalService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\IFestivalService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:16:44.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IRezervareService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IRezervareService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\IRezervareService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IRezervareService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\IRezervareService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:21:09.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IUserService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:16:13.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MainFormUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormUser.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainFormUser.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainFormUser.cs [Design]",
+              "RelativeToolTip": "FestivalApp\\MainFormUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T11:03:43.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\LoginForm.Designer.cs",
+              "RelativeToolTip": "FestivalApp\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:33:23.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainForm.cs [Design]",
+              "RelativeToolTip": "FestivalApp\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:37:40.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FestivalApp.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\FestivalApp.csproj",
+              "RelativeDocumentMoniker": "FestivalApp\\FestivalApp.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\FestivalApp.csproj",
+              "RelativeToolTip": "FestivalApp\\FestivalApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-25T10:40:32.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainForm.Designer.cs",
+              "RelativeToolTip": "FestivalApp\\MainForm.Designer.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:37:45.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\MainForm.cs",
+              "RelativeToolTip": "FestivalApp\\MainForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:37:47.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\LoginForm.cs [Design]",
+              "RelativeToolTip": "FestivalApp\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:28:58.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:05:59.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\UserService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\UserService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:16:23.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RezervareService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\RezervareService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\RezervareService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\RezervareService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\RezervareService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:21:21.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BiletService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\BiletService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\BiletService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\BiletService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\BiletService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:20:55.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IBiletService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IBiletService.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Services\\IBiletService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Services\\IBiletService.cs",
+              "RelativeToolTip": "FestivalApp\\Services\\IBiletService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:20:44.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IBiletRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IBiletRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Interfaces\\IBiletRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IBiletRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Interfaces\\IBiletRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:08:21.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IEvenimentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IEvenimentRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Interfaces\\IEvenimentRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IEvenimentRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Interfaces\\IEvenimentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:08:05.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IFestivalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IFestivalRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Interfaces\\IFestivalRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IFestivalRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Interfaces\\IFestivalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:07:47.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IRezervareRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IRezervareRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Interfaces\\IRezervareRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Interfaces\\IRezervareRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Interfaces\\IRezervareRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:08:59.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BiletRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\BiletRepository.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Repositories\\Implementations\\BiletRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Repositories\\Implementations\\BiletRepository.cs",
+              "RelativeToolTip": "FestivalApp\\Repositories\\Implementations\\BiletRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:10:07.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Form1.cs",
+              "RelativeDocumentMoniker": "FestivalApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\FestivalApp\\FestivalApp\\Form1.cs [Design]",
+              "RelativeToolTip": "FestivalApp\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T10:00:18.77Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
